@@ -1,0 +1,1145 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: arial,sans-serif;
+    max-width: 100%;
+    padding-top: 100px;
+    background-color: azure;
+}
+    
+.home-page{
+   background-image: url(images/photo_a.jpg); 
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #222;
+    margin-bottom: 20px;
+
+}
+.logo{
+    color: white;
+   font-weight: bold;
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+nav ul li a:hover{
+    color: gold;
+}
+.search-box input{
+     padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    width: 180px;
+}
+.search-box nav ul{
+    position: relative;
+    top: 10px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    height: 400px;
+    background: #222;
+    color: white;
+    width: 600px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15 px rgba(red, green, blue, alpha);
+    transition: 0.3s;
+    position: relative;
+    top: 100px;
+    left: 500px;
+   }
+.container :hover{
+    color: white;
+    transition: 0.5s;
+    transform: translateY(-10px);
+    
+}
+.container h1{
+    margin-bottom: 15px;
+}
+.container p{
+    font-size: 15px;
+    line-height: 1.5;
+    position: relative;
+    top:10px
+}
+ .container button{
+    margin: 20px;
+    padding: 15px 25px;
+    border: none;
+    background: white;
+    font-size: 16px;
+    position: relative;
+    top: 100px;
+    border-radius: 8px;
+    cursor: pointer;
+    color:black;
+}
+ .container button:hover{
+    color:red;
+    transition: 0.3s;
+    background:aqua;
+}
+.landing-page{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    align-items: center;
+    gap: 35px;
+    padding: 70px 7%;
+    background-color: azure;
+}
+
+
+.first-info {
+    padding: 25px;
+}
+
+.first-info h1 {
+    font-size: 42px;
+    color: #172b35;
+    margin-bottom: 20px;
+}
+
+.first-info p {
+    font-size: 17px;
+    color: #666;
+    margin-bottom: 25px;
+}
+.first-info button {
+    background-color: #b58b4c;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.first-info button:hover {
+    background-color: gold;
+    color:black ;
+}
+.name{
+    position: absolute;
+    left: 5%;
+    top: 105%;
+    transform: translateY(-50%);
+  background-color: #102c26;
+    border: 5px solid black;
+    border-radius: 20px;
+    padding: 20px 30px;
+    height: 100px;
+    width: 300px;
+    color: white;
+    text-align: center;
+}
+.landing-page-image img {
+    width: 500px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.menu-container{
+    background-color: azure;
+}
+.card{
+    box-shadow: chocolate;
+    padding:25px;
+    text-align: center;
+    border: 2px solid black;
+    height: 300px;
+    width: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: lightblue;
+}
+.card img{
+    width: 100%;
+    height:200px;
+    object-fit: cover;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.food-container{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+     width: 100%;
+    height: 850px;
+    border-radius: 30px;
+    border: 10px solid black;
+    background-color: black;
+    margin-bottom: 50px;
+}
+.drinks-container{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+    width: 100%;
+    height: 400px;
+    border-radius: 30px;
+    border: 10px solid black;
+    background-color: black;
+}
+
+img{
+    width:370px;
+    height: 400px;
+}
+img:hover{
+    transform:scale(1.1)
+}
+.card-info{
+    width: 800px;
+    height: 400px;
+    border-radius: 30px;
+    border: 10px solid black;
+    background-color: black;
+    color: white;
+}
+.contactus_page{
+    background-color:azure;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px;
+}
+#contactus{
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px;
+    padding: 5px;
+    margin: 10px;
+    font-style: oblique;
+    
+}
+textarea{
+    padding: 30px;
+    margin: 10px;
+    border-radius: 20px;
+
+}
+ button{
+    margin: 20px;
+    background-color: #b58b4c;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+  button:hover{
+    transform: scale(1.1);
+   background-color: gold;
+   color: black;
+}
+
+
+
+.first-image img{
+    height: 100%;
+    width: 100%;
+}
+.hero{
+    
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+     
+}
+#learn-more{
+      background-color: #b58b4c;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3;
+    text-decoration: none;
+    
+}
+#learn-more:hover{
+    background-color: gold;
+    color: black;
+    transform: scale(1.1);
+}
+.first-card{
+    box-shadow: chocolate;
+    padding:25px;
+    text-align: center;
+    border: 2px solid black;
+    height: 100;
+    width: 400px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: lightblue;
+
+}
+.image-gallery{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    
+}
+.left-image img {
+    width: 250px;
+    height:400px;
+    object-fit: cover;
+
+}
+.right-image{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+
+}
+.right-image img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    gap: 0px;
+}
+.about-us-container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: azure;
+}
+.about-us{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+#photo{
+    height: 200px;
+}
+.card-info1{
+    padding: 20px;
+}
+.card-info1 h1{
+     font-size: 42px;
+    color: #172b35;
+    margin-bottom: 20px;
+}
+.card-info1 p{
+   font-size: 17px;
+    color: #666;
+    margin-bottom: 25px;
+}
+.card-info-ourMission{
+    width: 500px;
+    height: 400px;
+    border-radius: 30px;
+    border: 10px solid black;
+    background-color: black;
+    color: white;
+    gap: 15px;
+}
+.card-info-ourService{
+    width: 100%;
+    height: 400px;
+    border-radius: 30px;
+    border: 10px solid black;
+    background-color: black;
+    color: white;
+
+}
+
+.about-us-cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: black;
+}
+#our-misssion{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 5px;
+}
+#why-choose{
+    width: 100%;
+    height: 200px;
+    border-radius: 30px;
+    border: 10 px solid black;
+    background-color: black;
+    color: white;
+}
+.order{
+    display: grid;
+    grid-template-columns: 250px 250px;
+    gap:15px;
+    justify-content: start;
+    margin-left: 20px ;
+    align-items: start;
+}
+.foods .drinks{
+    padding: 5px; 
+
+}
+footer{
+    font-style:oblique;
+     font-weight: bold;
+    padding: 20px;
+    margin: 20px;
+    color: #222;
+    background: lightblue;
+    position: relative;
+    top: 150px;
+
+
+}
+ footer nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+ footer nav ul li a{
+    text-decoration: none;
+    color:black;
+    font-size: 18px;
+}
+footer nav ul li a:hover{
+    color: blue;
+}
+.hero1{
+height: 430px;
+    margin-top: 75px;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("images/photo_24.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-color: azure;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+
+   
+
+.intro h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+    color: #666;
+}
+
+.rooms {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 25px 4% 70px;
+}
+.room-page{
+    background-color: azure;
+}
+.room-card {
+    
+    background:lightblue;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.room-card:hover {
+    transform: scale3d(1.04, 1.04, 1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.room-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.room-info {
+    padding: 20px;
+}
+
+.room-info h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.room-info p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.room-info ul {
+    padding-left: 20px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+
+.btn {
+    display: inline-block;
+    background: #bd8b37;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+   background-color: gold;
+   color: black;
+}
+
+footer {
+    background: #102c26;
+    color: white;
+    text-align: center;
+    padding: 3px 20px;
+}
+
+footer h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin-bottom: 25px;
+}
+
+
+
+   
+
+.hero {
+    height: 380px;
+    margin-top: 75px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("images/photo_25.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 43px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+
+.intro {
+    text-align: center;
+    padding: 55px 10% 35px;
+}
+
+.intro h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #666;
+    line-height: 1.8;
+}
+
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 40px;
+    padding: 40px 7% 70px;
+}
+
+.contact-info {
+    background: #102c26;
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.info-description {
+    color: #ddd;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.icon {
+    background: #bd8b37;
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.info-item h3 {
+    margin-bottom: 8px;
+    color: #e4bb70;
+}
+
+.info-item p {
+    color: #eee;
+    line-height: 1.5;
+}
+
+
+
+.contact-form {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact-form h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.contact-form > p {
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #bd8b37;
+    box-shadow: 0 0 5px rgba(189,139,55,0.3);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background: #bd8b37;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #102c26;
+}
+
+
+
+.location {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.location h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.location p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+
+footer p {
+    margin-bottom: 10px;
+    color: #ddd;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+#contact-form {
+    scroll-margin-top: 100px;
+}
+
+
+@media screen and (max-width: 900px) {
+
+    
+    header {
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    nav ul li a {
+        font-size: 15px;
+    }
+
+    .search-box input {
+        width: 140px;
+    }
+
+    
+    .container {
+        width: 80%;
+        height: auto;
+        left: auto;
+        top: 50px;
+        margin: 0 auto;
+    }
+
+    .landing-page {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        padding: 40px 5%;
+    }
+
+    .landing-page-image img {
+        width: 100%;
+        height: 350px;
+    }
+
+    .name {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 20px auto;
+        max-width: 90%;
+    }
+
+    
+    .hero {
+        grid-template-columns: 1fr;
+        height: 350px;
+        margin-top: 20px;
+        padding: 20px;
+    }
+
+    .hero1 {
+        height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    
+    .food-container,
+    .drinks-container {
+        grid-template-columns: repeat(3, 1fr);
+        height: auto;
+        padding: 15px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+    
+    .about-us {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-us-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .card-info-ourMission {
+        width: 100%;
+        height: auto;
+    }
+
+    #our-misssion {
+        grid-template-columns: 1fr 2fr;
+    }
+
+    
+    .image-gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .left-image img,
+    .right-image img {
+        width: 100%;
+    }
+
+    .rooms {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    
+    .contact-container {
+        grid-template-columns: 1fr;
+        padding: 30px 5%;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+    .order {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding-top: 150px;
+        overflow-x: hidden;
+    }
+
+
+    header {
+        height: auto;
+        min-height: 140px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 10px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .search-box input {
+        width: 180px;
+        max-width: 100%;
+    }
+
+    
+    .container {
+        width: 90%;
+        height: auto;
+        padding: 20px;
+        left: auto;
+        top: 20px;
+        margin: 0 auto;
+    }
+
+    .container h1 {
+        font-size: 25px;
+    }
+
+    .container p {
+        font-size: 14px;
+    }
+
+    .container button {
+        top: 0;
+        margin: 15px;
+    }
+
+    .landing-page {
+        grid-template-columns: 1fr;
+        padding: 30px 5%;
+        gap: 20px;
+    }
+
+    .first-info {
+        padding: 10px;
+    }
+
+    .first-info h1 {
+        font-size: 30px;
+    }
+
+    .first-info p {
+        font-size: 15px;
+    }
+
+    .landing-page-image img {
+        width: 100%;
+        height: 260px;
+    }
+
+    .name {
+        position: relative;
+        width: 90%;
+        max-width: 300px;
+        height: auto;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+
+    .hero,
+    .hero1 {
+        height: 300px;
+        margin-top: 10px;
+        padding: 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    
+    .about-us {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-us-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    #our-misssion {
+        grid-template-columns: 1fr;
+    }
+
+    .card-info1 {
+        padding: 15px;
+    }
+
+    .card-info1 h1 {
+        font-size: 30px;
+    }
+
+    .card-info-ourMission,
+    .card-info-ourService,
+    #why-choose {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .food-container,
+    .drinks-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        height: auto;
+        padding: 10px;
+        gap: 12px;
+        border-width: 5px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 130px;
+    }
+
+    
+    .image-gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+    }
+
+    .left-image img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .right-image {
+        grid-template-rows: 1fr 1fr;
+        gap: 5px;
+    }
+
+    .right-image img {
+        width: 100%;
+        height: 122px;
+    }
+
+    .rooms {
+        grid-template-columns: 1fr;
+        padding: 20px 5%;
+        gap: 20px;
+    }
+
+    .room-card img {
+        height: 220px;
+    }
+
+    .intro {
+        padding: 30px 5%;
+    }
+
+    .intro h2 {
+        font-size: 27px;
+    }
+
+    
+    .contact-container {
+        grid-template-columns: 1fr;
+        padding: 20px 5%;
+        gap: 20px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+        font-size: 23px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+    }
+
+    .location {
+        padding: 30px 5%;
+    }
+
+
+    .order {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-left: 5px;
+    }
+
+    
+    img {
+        max-width: 100%;
+    }
+    footer {
+        margin: 10px 0;
+        padding: 20px 10px;
+        top: 0;
+    }
+    footer nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    footer nav ul li a {
+        font-size: 14px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+}
