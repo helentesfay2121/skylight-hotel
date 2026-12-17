@@ -6,6 +6,7 @@
 }
 body{
     font-family: arial,sans-serif;
+    width: 100%;
     max-width: 100%;
     padding-top: 100px;
     background-color: azure;
@@ -66,15 +67,16 @@ nav ul li a:hover{
     height: 400px;
     background: #222;
     color: white;
-    width: 600px;
+    width: min(600px, 90%);
     padding: 30px;
     border-radius: 15px;
     text-align: center;
-    box-shadow: 0 4px 15 px rgba(red, green, blue, alpha);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
     transition: 0.3s;
     position: relative;
-    top: 100px;
-    left: 500px;
+    top: 0;
+    left: 0;
+    margin: 0 auto;
    }
 .container :hover{
     color: white;
@@ -110,7 +112,7 @@ nav ul li a:hover{
 }
 .landing-page{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: center;
     gap: 35px;
     padding: 70px 7%;
@@ -172,7 +174,7 @@ nav ul li a:hover{
     background-color: azure;
 }
 .card{
-    box-shadow: chocolate;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     padding:25px;
     text-align: center;
     border: 2px solid black;
@@ -192,7 +194,8 @@ nav ul li a:hover{
 }
 .food-container{
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    min-width: 0;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 20px;
      width: 100%;
     height: 850px;
@@ -203,7 +206,8 @@ nav ul li a:hover{
 }
 .drinks-container{
     display: grid;
-    grid-template-columns: repeat(5,1fr);
+    min-width: 0;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 20px;
     width: 100%;
     height: 400px;
@@ -213,8 +217,8 @@ nav ul li a:hover{
 }
 
 img{
-    width:370px;
-    height: 400px;
+    max-width: 100%;
+    height: auto;
 }
 img:hover{
     transform:scale(1.1)
@@ -283,7 +287,7 @@ textarea{
     border-radius: 5px;
     font-size: 16px;
     cursor: pointer;
-    transition: background-color 0.3;
+    transition: background-color 0.3s;
     text-decoration: none;
     
 }
@@ -293,11 +297,11 @@ textarea{
     transform: scale(1.1);
 }
 .first-card{
-    box-shadow: chocolate;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     padding:25px;
     text-align: center;
     border: 2px solid black;
-    height: 100;
+    height: 300px;
     width: 400px;
     border-radius: 20px;
     overflow: hidden;
@@ -322,7 +326,7 @@ textarea{
 
 }
 .right-image img{
-    width: 250px;
+    width: 100%;
     height: 200px;
     object-fit: cover;
     gap: 0px;
@@ -387,7 +391,7 @@ textarea{
     width: 100%;
     height: 200px;
     border-radius: 30px;
-    border: 10 px solid black;
+    border: 10px solid black;
     background-color: black;
     color: white;
 }
@@ -428,8 +432,15 @@ footer{
 footer nav ul li a:hover{
     color: blue;
 }
-.hero1{
-height: 430px;
+
+
+nav a:hover,
+nav .active {
+    color: #d6ad62;
+}
+
+.hero1 {
+    height: 430px;
     margin-top: 75px;
     background:
         linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
@@ -445,8 +456,20 @@ height: 430px;
     color: white;
 }
 
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
 
-   
+.hero p {
+    font-size: 19px;
+}
+
+
+.intro {
+    text-align: center;
+    padding: 55px 10% 35px;
+}
 
 .intro h2 {
     font-size: 35px;
@@ -772,7 +795,7 @@ html {
 
     
     .container {
-        width: 80%;
+        width: 90%;
         height: auto;
         left: auto;
         top: 50px;
@@ -780,7 +803,7 @@ html {
     }
 
     .landing-page {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 25px;
         padding: 40px 5%;
     }
@@ -834,7 +857,7 @@ html {
 
     
     .about-us {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .about-us-cards {
@@ -862,7 +885,7 @@ html {
     }
 
     .rooms {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     
@@ -945,7 +968,7 @@ html {
     }
 
     .landing-page {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         padding: 30px 5%;
         gap: 20px;
     }
@@ -997,7 +1020,7 @@ html {
 
     
     .about-us {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
 
@@ -1068,7 +1091,7 @@ html {
     }
 
     .rooms {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         padding: 20px 5%;
         gap: 20px;
     }
